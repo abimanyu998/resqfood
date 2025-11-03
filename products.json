@@ -1,0 +1,34 @@
+{
+  "belanja": [
+    {"name": "Sayur Segar", "price": 10000, "image": "assets/sayur.jpg"},
+    {"name": "Beras Organik", "price": 50000, "image": "assets/beras.jpg"},
+    {"name": "Minyak Goreng", "price": 30000, "image": "assets/minyak.jpg"},
+    {"name": "Telur Ayam", "price": 27000, "image": "assets/telur.jpg"},
+    {"name": "Buah Segar", "price": 25000, "image": "assets/buah.jpg"},
+    {"name": "Gula Pasir", "price": 15000, "image": "assets/gula.jpg"}
+  ],
+  "snack": [
+    {"name": "Pizza Margherita", "price": 12000, "image": "assets/makanan4.jpg"},
+    {"name": "Burger Classic", "price": 10000, "image": "assets/makanan2.jpg"},
+    {"name": "Roti Canap", "price": 15000, "image": "assets/makanan3.jpg"},
+    {"name": "Roti Pizza", "price": 11000, "image": "assets/makanan1.jpg"},
+    {"name": "Martabak", "price": 5000, "image": "assets/martabak.jpg"},
+    {"name": "Nasi Goreng", "price": 9000, "image": "assets/nasigoreng.jpg"}
+  ],
+  "minuman": [
+    {"name": "Jus Alpukat", "price": 15000, "image": "assets/jusalpukat.jpg"},
+    {"name": "Es Teh Manis", "price": 8000, "image": "assets/esteh.jpg"},
+    {"name": "Kopi Susu", "price": 12000, "image": "assets/susucoklat.jpg"},
+    {"name": "Air Mineral", "price": 5000, "image": "assets/airmineral.jpg"},
+    {"name": "Jus Jeruk", "price": 10000, "image": "assets/jusjeruk.jpg"},
+    {"name": "Kopi", "price": 15000, "image": "assets/kopi.jpg"}
+  ],
+  "lainnya": [
+    {"name": "Tisu Basah", "price": 7000, "image": "assets/tisu.jpg"},
+    {"name": "Sabun Mandi", "price": 14000, "image": "assets/sabun.jpg"},
+    {"name": "Detergen", "price": 18000, "image": "assets/detergen.jpg"},
+    {"name": "Sikat Gigi", "price": 6000, "image": "assets/sikat.jpg"},
+    {"name": "Pasta Gigi", "price": 12000, "image": "assets/pastagigi.jpg"},
+    {"name": "Minyak Angin", "price": 20000, "image": "assets/minyakangin.jpg"}
+  ]
+}
